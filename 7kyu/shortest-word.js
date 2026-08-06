@@ -7,6 +7,5 @@
 function findShort(s){
 	const lengthArrayOfString = s.split(' ').map(word => word.length)
 	
-
 	return Math.min(...lengthArrayOfString)
 }
