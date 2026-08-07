@@ -19,5 +19,3 @@ function generateShape(integer) {
 
 	return resultString.trim()
 }
-
-console.log(generateShape(5))
