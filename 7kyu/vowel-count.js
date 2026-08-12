@@ -18,5 +18,3 @@ function getCount(str) {
 
   return countVowels;
 }
-
-console.log(getCount('abracadabra'))
